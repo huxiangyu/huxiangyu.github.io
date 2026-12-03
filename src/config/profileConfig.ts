@@ -9,7 +9,7 @@ export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/hu.jpg",
 
 	// 名字
-	name: "huxiangyu",
+	name: "huxyu",
 
 	// 个人签名
 	bio: "Hello, I'm huxiangyu.",
