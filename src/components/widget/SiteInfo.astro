@@ -214,7 +214,7 @@ const detailItems: {
       data-expand-text={i18n(I18nKey.siteInfoExpand)}
       data-collapse-text={i18n(I18nKey.siteInfoCollapse)}
     >
-      <div class="site-info-detail overflow-hidden collapsed">
+      <div class="site-info-detail overflow-hidden">
         <div class="grid grid-cols-2 gap-2">
           {
             detailItems.map(
@@ -279,8 +279,8 @@ const detailItems: {
       const collapseText = this.dataset.collapseText || "收起构建信息";
 
       // 初始状态已在 HTML 中通过 class="collapsed" 设定，JS 只需同步文字
-      let expanded = false;
-      textEl.textContent = expandText;
+      let expanded = true;
+      textEl.textContent = collapseText;
 
       btn.addEventListener("click", () => {
         expanded = !expanded;
