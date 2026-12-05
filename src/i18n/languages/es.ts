@@ -462,6 +462,7 @@ export const es: Translation = {
 	[Key.siteInfo]: "Información del sitio",
 	[Key.siteInfoBuildTime]: "Fecha de compilación",
 	[Key.siteInfoBuildPlatform]: "Plataforma de compilación",
+	[Key.siteInfoHostingPlatform]: "Plataforma de alojamiento",
 	[Key.siteInfoBlogVersion]: "Versión del blog",
 	[Key.siteInfoAstroVersion]: "Versión de Astro",
 	[Key.siteInfoNodeVersion]: "Versión de Node",

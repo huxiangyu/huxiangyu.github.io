@@ -462,6 +462,7 @@ export const ru: Translation = {
 	[Key.siteInfo]: "Информация о сайте",
 	[Key.siteInfoBuildTime]: "Время сборки",
 	[Key.siteInfoBuildPlatform]: "Платформа сборки",
+	[Key.siteInfoHostingPlatform]: "Платформа хостинга",
 	[Key.siteInfoBlogVersion]: "Версия блога",
 	[Key.siteInfoAstroVersion]: "Astro",
 	[Key.siteInfoNodeVersion]: "Node",
