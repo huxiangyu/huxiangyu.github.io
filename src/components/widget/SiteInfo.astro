@@ -111,12 +111,6 @@ const mainItems = [
 		label: i18n(I18nKey.siteInfoLicense),
 		value: licenseName,
 	},
-  {
-		icon: "material-symbols:language",
-		label: i18n(I18nKey.siteInfoDomain),
-		value: siteDomain,
-		fullWidth: true,
-	},
 ];
 
 // 可折叠的项目（格子布局）
@@ -133,12 +127,13 @@ const detailItems: {
 		label: "Firefly",
 		value: `v${blogVersion}`,
 	},
+  */
 	{
 		icon: "material-symbols:rocket-launch-outline",
 		label: i18n(I18nKey.siteInfoAstroVersion),
 		value: `v${astroVersion}`,
 	},
-  */
+  
 	{
 		icon: "fa7-brands:node-js",
 		label: i18n(I18nKey.siteInfoNodeVersion),
@@ -153,6 +148,11 @@ const detailItems: {
 		icon: "material-symbols:computer-outline",
 		label: i18n(I18nKey.siteInfoSystem),
 		value: systemInfo,
+	},
+  {
+		icon: "material-symbols:language",
+		label: i18n(I18nKey.siteInfoDomain),
+		value: siteDomain,
 		fullWidth: true,
 	},
 	{
