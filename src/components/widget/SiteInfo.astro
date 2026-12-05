@@ -94,9 +94,15 @@ const licenseName = licenseConfig.enable ? licenseConfig.name : "None";
 // 始终显示的项目（列表）
 const mainItems = [
 	{
-		icon: "material-symbols:cloud-outline",
+		icon: "material-symbols:build-outline",
 		label: i18n(I18nKey.siteInfoBuildPlatform),
 		value: buildPlatform,
+	},
+  {
+		key: "hosting-platform",
+		icon: "material-symbols:cloud-outline",
+		label: i18n(I18nKey.siteInfoHostingPlatform),
+		value: hostingPlatform,
 	},
   /*
 	{
@@ -156,7 +162,7 @@ const detailItems: {
 		value: systemInfo,
 	},
 	{
-		icon: "material-symbols:build-outline",
+		icon: "material-symbols:schedule-outline",
 		label: i18n(I18nKey.siteInfoBuildTime),
 		value: buildTime,
 		fullWidth: true,
