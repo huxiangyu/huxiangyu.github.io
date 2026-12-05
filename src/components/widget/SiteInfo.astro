@@ -98,16 +98,24 @@ const mainItems = [
 		label: i18n(I18nKey.siteInfoBuildPlatform),
 		value: buildPlatform,
 	},
+  /*
 	{
 		icon: "mdi:clover",
 		label: i18n(I18nKey.siteInfoBlogVersion),
 		value: `Firefly v${blogVersion}`,
 		href: "https://github.com/CuteLeaf/Firefly",
 	},
+  */
 	{
 		icon: "material-symbols:copyright-outline",
 		label: i18n(I18nKey.siteInfoLicense),
 		value: licenseName,
+	},
+  {
+		icon: "material-symbols:language",
+		label: i18n(I18nKey.siteInfoDomain),
+		value: siteDomain,
+		fullWidth: true,
 	},
 ];
 
@@ -119,12 +127,7 @@ const detailItems: {
 	value: string;
 	fullWidth?: boolean;
 }[] = [
-	{
-		icon: "material-symbols:language",
-		label: i18n(I18nKey.siteInfoDomain),
-		value: siteDomain,
-		fullWidth: true,
-	},
+  /*
 	{
 		icon: "mdi:clover",
 		label: "Firefly",
@@ -135,6 +138,7 @@ const detailItems: {
 		label: i18n(I18nKey.siteInfoAstroVersion),
 		value: `v${astroVersion}`,
 	},
+  */
 	{
 		icon: "fa7-brands:node-js",
 		label: i18n(I18nKey.siteInfoNodeVersion),
@@ -145,18 +149,19 @@ const detailItems: {
 		label: i18n(I18nKey.siteInfoPnpmVersion),
 		value: pnpmVersion,
 	},
+  {
+		icon: "material-symbols:computer-outline",
+		label: i18n(I18nKey.siteInfoSystem),
+		value: systemInfo,
+		fullWidth: true,
+	},
 	{
 		icon: "material-symbols:build-outline",
 		label: i18n(I18nKey.siteInfoBuildTime),
 		value: buildTime,
 		fullWidth: true,
 	},
-	{
-		icon: "material-symbols:computer-outline",
-		label: i18n(I18nKey.siteInfoSystem),
-		value: systemInfo,
-		fullWidth: true,
-	},
+
 ];
 ---
 
