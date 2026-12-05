@@ -75,8 +75,8 @@ export const sidebarLayoutConfig: SidebarLayoutConfig = {
 			showOnPostPage: true,
 			// 组件专属配置
 			specificConfig: {
-				// 折叠阈值：当分类数量超过>5个时自动折叠
-				collapseThreshold: 5,
+				// 折叠阈值：当分类数量超过>10个时自动折叠
+				collapseThreshold: 10,
 			},
 		},
 		{
