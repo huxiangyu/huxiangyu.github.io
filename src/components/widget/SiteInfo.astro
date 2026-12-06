@@ -67,20 +67,28 @@ const buildPlatform = detectBuildPlatform({
 
 // 系统信息（平台 + 架构）
 const platformMap: Record<string, string> = {
-	win32: "Arch",
+// 	win32: "Windows",
+// 	darwin: "macOS",
+// 	linux: "Linux",
+// 	freebsd: "FreeBSD",
+  win32: "Arch",
 	darwin: "Arch",
 	linux: "Arch",
 	freebsd: "Arch",
 };
 const archMap: Record<string, string> = {
-	x64: "Linux",
+//	x64: "x86_64",
+//	arm64: "ARM64",
+//	arm: "ARM",
+//	ia32: "x86",
+  x64: "Linux",
 	arm64: "Linux",
 	arm: "Linux",
 	ia32: "Linux",
 };
 const osName = platformMap[process.platform] || process.platform;
 const archName = archMap[process.arch] || process.arch;
-const systemInfo = `${osName}_${archName}`;
+const systemInfo = `${osName} ${archName}`;
 
 // 站点域名（去掉协议前缀）
 const siteDomain = siteConfig.site_url
