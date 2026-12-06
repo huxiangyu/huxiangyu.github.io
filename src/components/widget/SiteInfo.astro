@@ -93,11 +93,6 @@ const licenseName = licenseConfig.enable ? licenseConfig.name : "None";
 // ---- 组装展示数据 ----
 // 始终显示的项目（列表）
 const mainItems = [
-	{
-  icon: "material-symbols:cloud-outline",
-  label: i18n(I18nKey.siteInfoHostingPlatform),
-  value: "GitHub Pages",
-  },
   {
 		icon: "material-symbols:build-outline",
 		label: i18n(I18nKey.siteInfoBuildPlatform),
@@ -116,6 +111,11 @@ const mainItems = [
 		label: i18n(I18nKey.siteInfoLicense),
 		value: licenseName,
 	},
+  {
+  icon: "material-symbols:cloud-outline",
+  label: i18n(I18nKey.siteInfoHostingPlatform),
+  value: "GitHub&Cloudflare",
+  },
 ];
 
 // 可折叠的项目（格子布局）
