@@ -278,7 +278,8 @@ const detailItems: {
       const detail = this.querySelector(".site-info-detail");
       const textEl = this.querySelector(".site-info-toggle-text");
       const iconEl = this.querySelector(".site-info-toggle-icon");
-      if (!btn || !detail || !textEl) return;
+      // 新增 iconEl 校验
+      if (!btn || !detail || !textEl || !iconEl) return;
 
       const expandText = this.dataset.expandText || "展开构建信息";
       const collapseText = this.dataset.collapseText || "收起构建信息";
