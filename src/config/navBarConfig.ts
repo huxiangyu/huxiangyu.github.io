@@ -111,7 +111,7 @@ const getDynamicNavBarConfig = (): NavBarConfig => {
 			},
 			{
 				name: "Gitee",
-				url: "https://gitee.com/huxiangyu",
+				url: "https://gitee.com/huxxyu",
 				external: true,
 				icon: "fa7-brands:gitee",
 			},
