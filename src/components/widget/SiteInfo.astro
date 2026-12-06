@@ -69,18 +69,18 @@ const buildPlatform = detectBuildPlatform({
 const platformMap: Record<string, string> = {
 	win32: "Windows",
 	darwin: "macOS",
-	linux: "Linux",
+	linux: "Arch",
 	freebsd: "FreeBSD",
 };
 const archMap: Record<string, string> = {
-	x64: "x86_64",
+	x64: "Linux",
 	arm64: "ARM64",
 	arm: "ARM",
 	ia32: "x86",
 };
 const osName = platformMap[process.platform] || process.platform;
 const archName = archMap[process.arch] || process.arch;
-const systemInfo = `${osName} / ${archName}`;
+const systemInfo = `${osName} ${archName}`;
 
 // 站点域名（去掉协议前缀）
 const siteDomain = siteConfig.site_url
