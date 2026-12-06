@@ -291,7 +291,7 @@ const detailItems: {
         expanded = !expanded;
         detail.classList.toggle("collapsed", !expanded);
         textEl.textContent = expanded ? collapseText : expandText;
-        iconEl?.classList.toggle("rotate-180", expanded);
+        iconEl?.classList.toggle("rotate-180", !expanded);
       });
     }
   }
