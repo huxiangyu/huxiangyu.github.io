@@ -286,12 +286,13 @@ const detailItems: {
       // 初始状态已在 HTML 中通过 class="collapsed" 设定，JS 只需同步文字
       let expanded = true;
       textEl.textContent = collapseText;
-
+      // 初始化箭头：展开状态 → 加上 rotate-180，向上
+      iconEl.classList.toggle("rotate-180", expanded);
       btn.addEventListener("click", () => {
         expanded = !expanded;
         detail.classList.toggle("collapsed", !expanded);
         textEl.textContent = expanded ? collapseText : expandText;
-        iconEl?.classList.toggle("rotate-180", !expanded);
+        iconEl?.classList.toggle("rotate-180", expanded);
       });
     }
   }
