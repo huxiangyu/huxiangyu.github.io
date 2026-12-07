@@ -1,8 +1,8 @@
 ---
-title: Firefly 代码块示例
+title: 代码块示例
 published: 2026-02-03
 pinned: false
-description: 在Firefly中使用表达性代码的代码块在 Markdown 中的外观。
+description: 使用表达性代码的代码块在 Markdown 中的外观。
 tags: [Markdown, Firefly]
 category: 文章示例
 # image: ./images/firefly3.avif

@@ -2,7 +2,7 @@
 title: Front-matter（前置元信息）使用指南
 published: 2026-12-06
 pinned: true
-description: "如何使用 Firefly 博客模板。"
+description: "如何使用Front-matter（前置元信息）。"
 # image: "./cover.avif"
 tags: ["Firefly", "博客", "Markdown", "指南"]
 category: 博客指南
