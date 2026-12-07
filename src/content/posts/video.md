@@ -1,6 +1,6 @@
 ---
 title: 在文章中嵌入视频
-published: 2026-01-01
+published: 2026-12-01
 description: 这篇文章演示如何在博客文章中嵌入视频。
 tags: [示例, 视频, Firefly]
 category: 文章示例
@@ -26,8 +26,5 @@ published: 2023-10-19
 
 ## Bilibili
 
-<iframe width="100%" height="468" src="//player.bilibili.com/player.html?bvid=BV1fK4y1s7Qf&p=1&autoplay=0" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true" &autoplay=0> </iframe>
 
-
-
-<iframe width="100%" src="//player.bilibili.com/player.html?isOutside=true&aid=245421571&bvid=BV1kv411t7zY&cid=259022910&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+<iframe width="100%" height="528" src="//player.bilibili.com/player.html?isOutside=true&aid=245421571&bvid=BV1kv411t7zY&cid=259022910&p=1" scrolling="no" border="0" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>

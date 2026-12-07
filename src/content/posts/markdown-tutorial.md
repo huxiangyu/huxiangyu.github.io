@@ -1,7 +1,7 @@
 ---
 title: Markdown 教程
-published: 2026-01-01
-pinned: false
+published: 2026-12-05
+pinned: true
 description: 一个简明的 Markdown 博客示例。
 tags: [Markdown, 文章示例]
 category: 文章示例
