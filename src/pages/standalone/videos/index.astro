@@ -1,0 +1,57 @@
+---
+// src/pages/videos/index.astro
+const videoList = [
+  { name: "视频 01", path: "/standalone/videos/v01/" },
+  { name: "视频 02", path: "/standalone/videos/v02/" },
+  { name: "视频 03", path: "/standalone/videos/v03/" },
+];
+---
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>视频列表</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      font-family: system-ui, sans-serif;
+    }
+    .container {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin-bottom: 30px;
+      font-size: 24px;
+    }
+    a {
+      display: block;
+      color: #6cf;
+      padding: 12px 0;
+      font-size: 18px;
+      text-decoration: none;
+      border-bottom: 1px solid #222;
+    }
+    a:hover {
+      color: #9df;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>视频列表</h1>
+    {videoList.map(item => (
+      <a href={item.path}>{item.name}</a>
+    ))}
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+---
+const { currentPath } = Astro.props;
+
+const videoList = [
+  { name: "视频 01", path: "/standalone/videos/v01/" },
+  { name: "视频 02", path: "/standalone/videos/v02/" },
+  { name: "视频 03", path: "/standalone/videos/v03/" },
+];
+---
+<style>
+  .video-nav {
+    background: #111;
+    padding: 0.8rem 1rem;
+    text-align: center;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+  }
+  .video-nav a {
+    color: #ccc;
+    text-decoration: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+  }
+  .video-nav a.active {
+    background: #2266cc;
+    color: #fff;
+    font-weight: bold;
+  }
+  .video-nav a:hover:not(.active) {
+    background: #222;
+    color: #fff;
+  }
+</style>
+
+<div class="video-nav">
+  {videoList.map(item => (
+    <a
+      href={item.path}
+      class:list={[{ active: item.path === currentPath }]}
+    >
+      {item.name}
+    </a>
+  ))}
+</div>

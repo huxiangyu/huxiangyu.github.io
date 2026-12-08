@@ -3,7 +3,7 @@ title: 草稿示例
 published: 2026-6-01
 tags: [Markdown, 博客, 演示]
 category: 文章示例
-draft: true
+draft: false
 slug: draft
 ---
 
@@ -19,5 +19,5 @@ title: 草稿示例
 published: 2024-01-11T04:40:26.381Z
 tags: [Markdown, 博客, 演示]
 category: 示例
-draft: false
+draft: true
 ---
