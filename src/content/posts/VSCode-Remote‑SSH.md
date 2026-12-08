@@ -5,7 +5,7 @@ pinned: false
 description: 本机硬件存在限制，无法顺畅运行新版前端编译环境。借助 Tailscale 内网组网 + VSCode Remote‑SSH，把博客开发环境全部放在远端机器，本机只负责编辑器界面和浏览器预览，编译、热更新、Git 推送全部交由远端完成，避开硬件短板，流程稳定清爽。
 tags: [Tailscale, Remote‑SSH, VSCode]
 category: 技术
-image: ./images/VSCode-Remote‑SSH.png
+image: ./images/VSCode-Remote‑SSH.avif
 slug: VSCode-Remote‑SSH
 series: "VSCode"
 seriesOrder: 1
