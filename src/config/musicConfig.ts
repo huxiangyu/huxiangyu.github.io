@@ -52,11 +52,18 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 		playlist: [
 			{
 				name: "后青春期的诗",
-				artist: "五月天 / 后青春期的诗 ",
+				artist: "五月天 / 后青春期的诗",
 				url: "/assets/music/后青春期的诗.mp3",
 				cover: "/assets/music/cover/后青春期的诗.webp",
 				lrc: "",
 			},
+		//	{
+		//		name: "后青春期的诗",
+		//		artist: "五月天 / 后青春期的诗 ",
+		//		url: "/assets/music/后青春期的诗.mp3",
+		//		cover: "/assets/music/cover/后青春期的诗.webp",
+		//		lrc: "",
+		//	},
 		],
 	},
 };
