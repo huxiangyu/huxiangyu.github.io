@@ -51,10 +51,10 @@ export const musicPlayerConfig: MusicPlayerConfig = {
 	local: {
 		playlist: [
 			{
-				name: "示例音乐",
-				artist: "示例 / HOYO-MiX / Chevy",
-				url: "/assets/music/示例音乐.mp3",
-				cover: "/assets/music/cover/109951169585655912.webp",
+				name: "后青春期的诗",
+				artist: "五月天 / 后青春期的诗 ",
+				url: "/assets/music/后青春期的诗.mp3",
+				cover: "/assets/music/cover/后青春期的诗.webp",
 				lrc: "",
 			},
 		],
