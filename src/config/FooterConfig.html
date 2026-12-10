@@ -2,47 +2,35 @@
 	你可以在这个文件中使用HTML内容自定义网站底部的footer
 	You can use html to customize the footer at the bottom of the website in this file. 
 -->
-<div style="display:flex; justify-content:center; align-items:center; gap:1rem;">
-  <!-- 网站状态 在左边 -->
-  <span style="display:flex; align-items:center;">
-    <span style="vertical-align:middle;">网站状态:</span>
-    <a
-      href="https://stats.uptimerobot.com/FgMLxbg0Ss?utm_source=status_badge&utm_medium=referral"
-      target="_blank"
-      rel="noopener"
-      style="display:inline-block; vertical-align:middle; margin:0 4px;"
-    >
-      <picture>
-        <source
-          media="(prefers-color-scheme: dark)"
-          srcset="https://badge.uptimerobot.com/psp/44526405cd2398180b14079dd5255043.svg?style=logo&theme=dark"
-        />
-        <img
-          src="https://badge.uptimerobot.com/psp/44526405cd2398180b14079dd5255043.svg?style=logo&theme=light"
-          alt="网站状态监控"
-          style="height:20px; vertical-align:middle;"
-        />
-      </picture>
-    </a>
-  </span>
+<div style="display:flex; justify-content:center; align-items:center; gap:1.5rem; flex-wrap:wrap;">
+  <!-- 网站状态 -->
+  <a
+    href="https://stats.uptimerobot.com/FgMLxbg0Ss?utm_source=status_badge&utm_medium=referral"
+    target="_blank"
+    rel="noopener noreferrer"
+    style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; transition: color 0.2s ease;"
+    class="footer-status-link"
+  >
+    站点状态：✅
+  </a>
 
-  <!-- 访问统计 在右边，图标在文字右侧 -->
+  <!-- 访问统计 -->
   <a
     href="https://cloud.umami.is/share/77qRB1paBR2Ntj5B"
     target="_blank"
-    rel="noopener"
-    style="text-decoration:none; color:inherit;"
+    rel="noopener noreferrer"
+    style="display:flex; align-items:center; gap:0.4rem; text-decoration:none; transition: color 0.2s ease;"
+    class="footer-status-link"
   >
-    访问统计:📊
+    访问统计：📊
   </a>
 </div>
 
 <style is:global>
-  div > a:last-child {
-    transition: color 0.2s ease;
+  .footer-status-link {
+    color: var(--color-text);
   }
-  div > a:last-child:hover {
-    color: #4f8cff;
-    text-decoration: underline;
+  .footer-status-link:hover {
+    color: #ff904f;
   }
 </style>
