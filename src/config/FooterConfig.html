@@ -2,4 +2,68 @@
 	你可以在这个文件中使用HTML内容自定义网站底部的footer
 	You can use html to customize the footer at the bottom of the website in this file. 
 -->
-	
+<!-- ① 今日统计：整体可点击，放在网站状态左边 -->
+<a
+  id="umami-today"
+  href="https://cloud.umami.is/analytics/us/share/8ejzFiuFSYgqZkrH"
+  target="_blank"
+  rel="noopener"
+  style="vertical-align:middle; margin-right:4px; text-decoration:none; color:inherit;"
+>
+  今日访客：<span id="umami-visitors">-</span>｜
+  今日浏览：<span id="umami-pageviews">-</span>｜
+</a>
+
+<!-- ② 网站状态（保持原样） -->
+<span style="vertical-align:middle;">网站状态:</span>
+<a
+  href="https://stats.uptimerobot.com/FgMLxbg0Ss?utm_source=status_badge&utm_medium=referral"
+  target="_blank"
+  rel="noopener"
+  style="display:inline-block; vertical-align:middle; margin:0 4px;"
+>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://badge.uptimerobot.com/psp/44526405cd2398180b14079dd5255043.svg?style=logo&theme=dark"
+    />
+    <img
+      src="https://badge.uptimerobot.com/psp/44526405cd2398180b14079dd5255043.svg?style=logo&theme=light"
+      alt="网站状态监控"
+      style="height:20px; vertical-align:middle;"
+    />
+  </picture>
+</a>
+
+<script is:inline>
+const shareToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaGFyZUlkIjoiNTQyNGQ5NmYtNWI5My00YTNlLWJjNTUtNTFkNmJiZGJlZTQzIiwic2hhcmVUeXBlIjoxLCJwYXJhbWV0ZXJzIjp7InV0bSI6ZmFsc2UsImdvYWxzIjpmYWxzZSwiZXZlbnRzIjpmYWxzZSwiY29tcGFyZSI6ZmFsc2UsImZ1bm5lbHMiOmZhbHNlLCJyZXZlbnVlIjpmYWxzZSwiam91cm5leXMiOmZhbHNlLCJvdmVydmlldyI6dHJ1ZSwicmVhbHRpbWUiOmZhbHNlLCJzZXNzaW9ucyI6ZmFsc2UsImJyZWFrZG93biI6ZmFsc2UsInJldGVudGlvbiI6ZmFsc2UsImFsbG93RmlsdGVyIjp0cnVlLCJhdHRyaWJ1dGlvbiI6ZmFsc2UsInBlcmZvcm1hbmNlIjpmYWxzZX0sIndlYnNpdGVJZCI6IjgwOGRlZWRhLTE2MjYtNDNjMy1iMzk5LTgyN2IxOGVhYTlkZiIsInR5cGUiOiJzaGFyZSIsImlhdCI6MTc5Njg3MjE5Nn0.JF-jMYPEd1HDjXUWnOAGmwdxB3CRHPxK047G1emg5xM";
+const websiteId = "808deeda-1626-43c3-b399-827b18eaa9df";
+
+const now = Date.now();
+const todayZero = new Date().setHours(0, 0, 0, 0);
+
+const todayUrl = `https://gateway-us.umami.is/api/websites/${websiteId}/stats?startAt=${todayZero}&endAt=${now}`;
+
+fetch(todayUrl, {
+  headers: { "X-Umami-Share-Token": shareToken }
+})
+  .then(res => res.json())
+  .then(data => {
+    console.log("umami stats:", data);
+    document.getElementById("umami-visitors").textContent = data.visitors ?? 0;
+    document.getElementById("umami-pageviews").textContent = data.pageviews ?? 0;
+  })
+  .catch(err => console.error("统计获取失败：", err));
+</script>
+
+<!-- 悬停高亮：用全局样式 + 提升优先级 + 覆盖内部 span -->
+<style is:global>
+  #umami-today {
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+  }
+  #umami-today:hover,
+  #umami-today:hover span {
+    color: #ffa44f !important;
+    text-decoration: underline;
+  }
+</style>
